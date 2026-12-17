@@ -1,0 +1,9 @@
+.env
+*.env
+*.key
+*.pem
+*secret*
+*password*
+*.gguf
+*.bin
+models/
