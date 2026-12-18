@@ -1,0 +1,16 @@
+# 智慧社区源码入库排除规则（模板，源码解压清理时使用）
+vendor/
+node_modules/
+runtime/
+cache/
+log/
+*.log
+upload/
+uploads/
+attachment/
+.env
+*.zip
+*.rar
+*.7z
+*.sql.gz
+*.bak
