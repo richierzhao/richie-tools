@@ -41,3 +41,12 @@
 - `README.md`：本分析与方案。
 - `database-tables.txt`：约 1,577 张表名清单（从数据库字典提取，不含数据与密钥）。
 - `.gitignore`：为后续源码入库准备的排除规则模板（vendor、上传、缓存、日志、.env 等）。
+
+## 2026-12-18 源码清理上传更新
+
+- 已在用户电脑解压到 `智慧社区源码/o2o_zhsq.jiayinyun.com/`，并分批传输核心源码到 VM 清理。
+- 本目录新增清理后的源码文本：`cms/`（Common、Lib/Action、Lib/Model）、`v20/`（app、config、route、view）、`api/`、`community/`、`conf/`（已排除含密钥配置）、`core/`、`plugin/`、`source/`、`village/` 及根目录入口文件（index.php、admin.php、nginx.conf、.htaccess）。
+- 排除：vendor、node_modules、upload、runtime、cache、log、app_down、packapp、demo、file、tpl/static 静态与模板大目录（未传输）、v20/vendor、v20/public、v20/extend 第三方 SDK、cms/Lib/ORG 第三方库、编译后的前端 static 包、min.js、图片/字体/二进制、o2o.sql（含数据的大文件）。
+- 密钥扫描：含疑似真实密钥字面量的文件已排除（清单见提交报告），`conf/db.php`、`conf/redis.php`、`v20/config/redis.php` 未上传；部署时需按 `.env.example` 自行填写数据库/Redis/微信/支付等配置。
+- 独立仓库 `zhihui-shequ` 创建被 GitHub 集成拒绝（403），故先分批上传到 richie-tools 的 `zhihui-shequ/`；用户手动新建空私有仓库后可迁移。
+- 部署仍需 PHP 7.1 + MySQL 5.6/MariaDB 10.x 环境，并补回 vendor、tpl/static 等未入库部分。

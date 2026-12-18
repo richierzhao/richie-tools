@@ -1,0 +1,20 @@
+RewriteEngine on
+
+RewriteRule cms\/(.*).(php)$ – [NC,F]
+RewriteRule conf\/(.*).(php)$ – [NC,F]
+RewriteRule core\/(.*).(php)$ – [NC,F]
+RewriteRule static\/(.*).(php)$ – [NC,F]
+RewriteRule tpl\/(.*).(php)$ – [NC,F]
+RewriteRule upload\/(.*).(php)$ – [NC,F]
+RewriteRule Cashier\/(.*).(php)$ – [NC,F]
+RewriteRule download\/(.*).(php)$ – [NC,F]
+RewriteRule app_down\/(.*).(php)$ – [NC,F]
+RewriteRule house_down\/(.*).(php)$ – [NC,F]
+RewriteRule wx-app\/(.*).(php)$ – [NC,F]
+RewriteRule runtime\/(.*).(php)$ – [NC,F]
+RewriteRule \.well-known\/(.*).(php)$ – [NC,F]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+
+RewriteRule ^(.*)$ index.php?/$1 [QSA,L]
