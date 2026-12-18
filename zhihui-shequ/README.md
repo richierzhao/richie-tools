@@ -50,3 +50,9 @@
 - 密钥扫描：含疑似真实密钥字面量的文件已排除（清单见提交报告），`conf/db.php`、`conf/redis.php`、`v20/config/redis.php` 未上传；部署时需按 `.env.example` 自行填写数据库/Redis/微信/支付等配置。
 - 独立仓库 `zhihui-shequ` 创建被 GitHub 集成拒绝（403），故先分批上传到 richie-tools 的 `zhihui-shequ/`；用户手动新建空私有仓库后可迁移。
 - 部署仍需 PHP 7.1 + MySQL 5.6/MariaDB 10.x 环境，并补回 vendor、tpl/static 等未入库部分。
+
+## 2026-12-19 部署后同步
+
+- 已部署到腾讯云轻量服务器（CentOS 7.6、Nginx + PHP 7.1 + MariaDB + Redis），旧入口域名授权校验用 Nginx 内部反代绕过（服务器 /etc/nginx/conf.d/default.conf，不在本仓库）。
+- 本次同步：根目录入口文件（shequ/wap/merchant/store/user/portal/enterprise/appapi/giftpick/pick/plugin.php，含 plugin.php 无参数判空修复）、.htaccess 禁止访问、百度地图 AK 替换（4 个文件）。新 AK 为浏览器端公开 key（Referer 白名单），非服务端密钥。
+- 仍按清理规则排除：vendor/upload/runtime/cache/log/packapp/demo/file/tpl/static/cms/Lib/ORG 第三方大库、二进制/图片字体/.min.js、o2o.sql 及 20 个含真实密钥的配置文件。GitHub 副本不能直接部署，完整整站在服务器 /www/zhihui。

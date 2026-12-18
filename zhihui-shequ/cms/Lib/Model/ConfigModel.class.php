@@ -109,7 +109,7 @@ class ConfigModel extends Model{
 
 
 			if(!$config['baidu_map_ak']){
-				$config['baidu_map_ak'] = '4c1bb2055e24296bbaef36574877b4e2';
+				$config['baidu_map_ak'] = 'LBbT5gooTIX74S1wTIKhtQx7HHv64DfD';
 			}
 			if(!$config['im_url']){
 				$config['im_url'] = 'https://im-link.weihubao.com';

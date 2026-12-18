@@ -185,7 +185,7 @@ class MarriageToolService
         }
 
         if(!empty($param['user_lng']) && !empty($param['user_lat'])){
-            $url = 'http://api.map.baidu.com/geocoder/v2/?output=json&pois=1&ak=4c1bb2055e24296bbaef36574877b4e2&location=' . $param['user_lat'] . ',' . $param['user_lng'];
+            $url = 'http://api.map.baidu.com/geocoder/v2/?output=json&pois=1&ak=LBbT5gooTIX74S1wTIKhtQx7HHv64DfD&location=' . $param['user_lat'] . ',' . $param['user_lng'];
             $result = $http->curlGet($url);
             $result = json_decode($result, true);
             $now_city['area_name'] = $result['result']['addressComponent']['city'];

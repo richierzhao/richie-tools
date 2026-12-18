@@ -54,7 +54,7 @@ class config{
 		
 			
 			if(!$config['baidu_map_ak']){
-				$config['baidu_map_ak'] = '4c1bb2055e24296bbaef36574877b4e2';
+				$config['baidu_map_ak'] = 'LBbT5gooTIX74S1wTIKhtQx7HHv64DfD';
 			}
 			if($config['mobile_head_color']){
 				if(stripos($config['mobile_head_color'],'rgb') !== false){

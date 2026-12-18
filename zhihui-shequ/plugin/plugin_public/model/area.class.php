@@ -45,7 +45,7 @@ class area{
 
         $map_config = C('config.map_config');
         if(!$map_config || $map_config == 'baidu'){
-            $url = 'http://api.map.baidu.com/geocoder/v2/?output=json&pois=1&ak=4c1bb2055e24296bbaef36574877b4e2&location=' . $lat . ',' . $lng;
+            $url = 'http://api.map.baidu.com/geocoder/v2/?output=json&pois=1&ak=LBbT5gooTIX74S1wTIKhtQx7HHv64DfD&location=' . $lat . ',' . $lng;
 
             $result = $http->curlGet($url);
             $result = json_decode($result, true);
